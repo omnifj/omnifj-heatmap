@@ -1,0 +1,618 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <meta name="theme-color" content="#f2efe5" />
+    <title>omnifj 的代码地貌 · GitHub 代码热力图</title>
+    <meta
+      name="description"
+      content="禾明（omnifj）的 GitHub 代码热力图：用等距像素柱，把 2024–2026 年的每一次提交垒成一片地貌。783 次贡献、23 个公开仓库，以及藏在日期里的节奏。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:title" content="omnifj 的代码地貌" />
+    <meta
+      property="og:description"
+      content="把每一天，垒成一片地貌。禾明（omnifj）的交互式 GitHub 贡献热力图。"
+    />
+    <meta property="og:image" content="./og-image.jpg" />
+    <meta property="og:image:width" content="1440" />
+    <meta property="og:image:height" content="900" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="omnifj 的代码地貌" />
+    <meta
+      name="twitter:description"
+      content="把每一天，垒成一片地貌。禾明（omnifj）的交互式 GitHub 贡献热力图。"
+    />
+    <meta name="twitter:image" content="./og-image.jpg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <script type="module" src="./src/main.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header" data-header>
+      <div class="container nav">
+        <a class="brand" href="#top" aria-label="omnifj 代码地貌，回到顶部">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <path d="M20 5 34 12.5 20 20 6 12.5Z" fill="#ff9a54" />
+            <path d="M6 12.5 20 20v5L6 17.5Z" fill="#dce876" />
+            <path d="M34 12.5 20 20v5l14-7.5Z" fill="#84c97a" />
+            <path d="M6 18.3 20 25.8v5L6 23.3Z" fill="#84c97a" />
+            <path d="M34 18.3 20 25.8v5l14-7.5Z" fill="#4d9573" />
+            <path d="M6 24.1 20 31.6v5L6 29.1Z" fill="#4d9573" />
+            <path d="M34 24.1 20 31.6v5l14-7.5Z" fill="#244435" />
+          </svg>
+          <span class="brand-word">omnifj</span>
+          <span class="brand-slash" aria-hidden="true">/</span>
+          <span class="brand-cn">代码地貌</span>
+        </a>
+
+        <nav class="nav-links" aria-label="主导航">
+          <a class="nav-link is-active" href="#top" data-section="top" aria-current="location">地貌</a>
+          <a class="nav-link" href="#rhythm" data-section="rhythm">节奏</a>
+          <a class="nav-link" href="#archive" data-section="archive">年表</a>
+          <a class="nav-link" href="#repos" data-section="repos">仓库</a>
+        </nav>
+
+        <a
+          class="nav-github"
+          href="https://github.com/omnifj"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-github-link
+        >
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+          </svg>
+          <span>@omnifj</span>
+          <svg class="icon-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" />
+          </svg>
+        </a>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- ===================================================================
+           HERO / TERRAIN
+           =================================================================== -->
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="eyebrow__dot" aria-hidden="true"></span>
+              <span class="eyebrow__main">FIELD NOTE 001</span>
+              <span class="eyebrow__line" aria-hidden="true"></span>
+              <span class="eyebrow__cn">代码地貌观测档案</span>
+            </div>
+            <h1 class="hero-title" id="hero-title">
+              <span class="title-line"><span>把每一天，</span></span>
+              <span class="title-line"><span>垒成一片<em>地貌</em>。</span></span>
+            </h1>
+            <p class="hero-lead">
+              这里是禾明（omnifj）的 GitHub 代码热力图。每一根等距像素柱，都是一天里真实留下的提交；高低起伏之间，藏着三年写代码的节奏与耐心。
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn--primary" href="#readout">
+                <span>开始观测</span>
+                <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M8 2.5v11M3.5 9 8 13.5 12.5 9" />
+                </svg>
+              </a>
+              <a
+                class="btn btn--ghost"
+                href="https://github.com/omnifj"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-github-link
+              >
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+                </svg>
+                <span>GitHub @omnifj</span>
+                <svg class="icon-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" />
+                </svg>
+              </a>
+            </div>
+
+            <dl class="hero-facts" aria-label="GitHub 档案速览">
+              <div class="hero-fact">
+                <dt>CONTRIBUTIONS <span class="fact-era">· 2024—2026</span></dt>
+                <dd><strong data-hero-total>783</strong><span>次贡献</span></dd>
+              </div>
+              <div class="hero-fact">
+                <dt>PUBLIC REPOSITORIES</dt>
+                <dd><strong data-hero-repos>23</strong><span>个公开仓库</span></dd>
+              </div>
+              <div class="hero-fact">
+                <dt>SINCE</dt>
+                <dd><strong data-hero-since>2023.12</strong><span>加入 GitHub</span></dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="hero-visual">
+            <div class="terrain-panel" id="terrain">
+              <div class="terrain-head">
+                <div class="terrain-label">
+                  <span class="terrain-label__mark" aria-hidden="true"></span>
+                  <span class="terrain-label__text">
+                    <strong>代码地貌</strong>
+                    <small>CODE TERRAIN</small>
+                  </span>
+                </div>
+                <div class="view-tabs" role="group" aria-label="选择统计区间">
+                  <button type="button" class="view-tab is-active" data-view-tab="last12" aria-pressed="true">近一年</button>
+                  <button type="button" class="view-tab" data-view-tab="2026" aria-pressed="false">2026</button>
+                  <button type="button" class="view-tab" data-view-tab="2025" aria-pressed="false">2025</button>
+                  <button type="button" class="view-tab" data-view-tab="2024" aria-pressed="false">2024</button>
+                </div>
+              </div>
+
+              <div class="terrain-stage" data-terrain-stage>
+                <canvas
+                  class="terrain-canvas"
+                  data-terrain-canvas
+                  tabindex="0"
+                  role="img"
+                  aria-roledescription="交互式等距热力图"
+                  aria-describedby="terrain-instructions"
+                  aria-label="近一年等距贡献热力图，共 329 次贡献。拖拽或使用方向键探索每一天。"
+                >
+                  近一年 GitHub 贡献热力图：329 次贡献，127 个活跃日。
+                </canvas>
+
+                <div class="terrain-topline">
+                  <span class="terrain-period">
+                    <i class="signal-dot" aria-hidden="true"></i>
+                    <span data-period-label>2025.12.28 — 2026.12.29</span>
+                  </span>
+                  <span class="terrain-legend" role="img" aria-label="图例：颜色由深绿到橙色，代表当日贡献由少到多">
+                    <span>少</span>
+                    <span class="legend-swatches" aria-hidden="true">
+                      <i class="tier-0"></i><i class="tier-1"></i><i class="tier-2"></i><i class="tier-3"></i><i class="tier-4"></i>
+                    </span>
+                    <span>多</span>
+                  </span>
+                </div>
+
+                <div class="terrain-hint" data-terrain-hint aria-hidden="true">
+                  <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="5.5" y="2.5" width="9" height="15" rx="4.5" />
+                    <path d="M10 5.5v3.5" />
+                  </svg>
+                  <span class="hint-desktop">拖拽旋转 · 悬停查看</span>
+                  <span class="hint-touch">左右拖动旋转 · 轻点查看</span>
+                </div>
+
+                <div class="terrain-tooltip" data-terrain-tooltip aria-hidden="true">
+                  <span class="terrain-tooltip__date" data-tooltip-date></span>
+                  <span class="terrain-tooltip__row">
+                    <span class="terrain-tooltip__count"><strong data-tooltip-count>0</strong> 次贡献</span>
+                    <span class="terrain-tooltip__tier" data-tooltip-tier></span>
+                  </span>
+                </div>
+              </div>
+
+              <div class="terrain-foot">
+                <div class="terrain-readout" data-readout aria-live="polite" aria-atomic="true">
+                  <span class="readout-dot" data-readout-dot aria-hidden="true"></span>
+                  <span class="readout-text">
+                    <span class="readout-label" data-readout-label>近一年 · 329 次贡献</span>
+                    <span class="readout-sub" data-readout-sub>2025.12.28 — 2026.12.29 · 127 个活跃日</span>
+                  </span>
+                </div>
+                <div class="terrain-controls" role="group" aria-label="图表控制">
+                  <button
+                    type="button"
+                    class="chart-btn"
+                    data-chart-action="log"
+                    aria-pressed="false"
+                    title="对数高度：让贡献较少的日子更清晰"
+                  >
+                    <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M2.5 14.5h13M4 11.5l3-4 2.5 2.5L14.5 4.5" />
+                    </svg>
+                    <span>对数</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="chart-btn"
+                    data-chart-action="flat"
+                    aria-pressed="false"
+                    title="压平：查看被前排遮挡的日期"
+                  >
+                    <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true">
+                      <path d="M3 5.5h12M3 9h12M3 12.5h12" />
+                    </svg>
+                    <span>压平</span>
+                  </button>
+                  <button
+                    type="button"
+                    class="chart-btn chart-btn--reset"
+                    data-chart-action="reset"
+                    disabled
+                    title="重置视角与高度"
+                  >
+                    <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                      <path d="M14.5 6.5A6 6 0 1 0 15 10M14.5 3v3.5H11" />
+                    </svg>
+                    <span>重置</span>
+                  </button>
+                </div>
+              </div>
+              <p class="sr-only" id="terrain-instructions">
+                这是可交互的等距贡献热力图。拖拽可以旋转视角与调整俯仰；鼠标悬停或轻点柱子查看当天贡献，再次点击已选中的柱子可取消。获得焦点后，左右方向键按周移动，上下方向键逐日移动，Home 和 End 跳到首尾，Escape 取消选中。也可以使用“对数”“压平”和“重置”按钮改变图表视图。
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           01 / READOUT
+           =================================================================== -->
+      <section class="readout section" id="readout" aria-labelledby="readout-title">
+        <div class="container">
+          <header class="section-head">
+            <div class="section-head__main">
+              <div class="kicker">
+                <span class="kicker__no">01</span>
+                <span class="kicker__line" aria-hidden="true"></span>
+                <span class="kicker__text">ANNUAL READOUT</span>
+                <span class="kicker__cn">年度读数</span>
+              </div>
+              <h2 class="section-title" id="readout-title">数字，是地貌的等高线。</h2>
+            </div>
+            <div class="section-aside readout-context">
+              <span class="meta-label">NOW VIEWING / 当前视图</span>
+              <strong data-readout-view>近一年</strong>
+              <span data-readout-period>2025.12.28 — 2026.12.29</span>
+            </div>
+          </header>
+
+          <div class="stats-grid" data-stats-grid data-view="last12">
+            <article class="stat">
+              <div class="stat-head">
+                <span class="stat-index">01</span>
+                <span class="stat-name">年度贡献</span>
+                <span class="stat-en">CONTRIBUTIONS</span>
+              </div>
+              <div class="stat-number">
+                <span class="stat-value" data-stat="total">329</span>
+                <span class="stat-unit">次</span>
+              </div>
+              <div class="stat-foot">
+                <span class="stat-note" data-stat-note="total">367 天 · 日均 0.90 次</span>
+                <span class="delta-badge" data-stat-delta="total" hidden></span>
+              </div>
+            </article>
+
+            <article class="stat">
+              <div class="stat-head">
+                <span class="stat-index">02</span>
+                <span class="stat-name">活跃天数</span>
+                <span class="stat-en">ACTIVE DAYS</span>
+              </div>
+              <div class="stat-number">
+                <span class="stat-value" data-stat="active">127</span>
+                <span class="stat-unit">天</span>
+              </div>
+              <div class="stat-foot">
+                <span class="meter-ring" data-stat-ring="active" style="--value: 34.6" aria-hidden="true"></span>
+                <span class="stat-note" data-stat-note="active">活跃占比 34.6%</span>
+              </div>
+            </article>
+
+            <article class="stat">
+              <div class="stat-head">
+                <span class="stat-index">03</span>
+                <span class="stat-name">最长连续</span>
+                <span class="stat-en">LONGEST STREAK</span>
+              </div>
+              <div class="stat-number">
+                <span class="stat-value" data-stat="streak">12</span>
+                <span class="stat-unit">天</span>
+              </div>
+              <div class="stat-foot">
+                <span class="stat-note" data-stat-note="streak">2026.09.29 — 10.10</span>
+              </div>
+            </article>
+
+            <article class="stat">
+              <div class="stat-head">
+                <span class="stat-index">04</span>
+                <span class="stat-name">单日峰值</span>
+                <span class="stat-en">PEAK DAY</span>
+              </div>
+              <div class="stat-number">
+                <span class="stat-value" data-stat="peak">24</span>
+                <span class="stat-unit">次</span>
+              </div>
+              <div class="stat-foot">
+                <span class="stat-note" data-stat-note="peak">2026.06.16 · 周二</span>
+              </div>
+            </article>
+          </div>
+          <p class="sr-only" data-stats-announcement aria-live="polite"></p>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           02 / RHYTHM
+           =================================================================== -->
+      <section class="rhythm section" id="rhythm" aria-labelledby="rhythm-title">
+        <div class="container rhythm-container">
+          <header class="section-head section-head--dark">
+            <div class="section-head__main">
+              <div class="kicker kicker--dark">
+                <span class="kicker__no">02</span>
+                <span class="kicker__line" aria-hidden="true"></span>
+                <span class="kicker__text">MONTHLY RHYTHM</span>
+                <span class="kicker__cn">月度节奏</span>
+              </div>
+              <h2 class="section-title section-title--light" id="rhythm-title">每一月，<br />都有自己的节奏。</h2>
+            </div>
+            <div class="section-aside rhythm-aside">
+              <p>柱子的高度，是一个月里所有提交的总和；颜色越暖，那个月的密度越高。把时间摊开来看，节奏就出来了。</p>
+              <div class="rhythm-peak">
+                <span class="meta-label">PEAK MONTH / 最活跃月份</span>
+                <strong data-rhythm-highlight>2026 年 6 月 · 94 次</strong>
+              </div>
+            </div>
+          </header>
+
+          <div class="rhythm-grid">
+            <article class="rhythm-card rhythm-card--months" aria-labelledby="months-title">
+              <header class="card-head">
+                <div class="card-head__title">
+                  <span class="card-kicker">BY MONTH</span>
+                  <h3 id="months-title">月度分布</h3>
+                </div>
+                <span class="card-hint">悬停或点选柱子</span>
+              </header>
+
+              <div class="monthly-readout" data-monthly-readout aria-live="polite" aria-atomic="true">
+                <span class="monthly-readout__count">
+                  <strong data-monthly-count>94</strong>
+                  <small>次贡献</small>
+                </span>
+                <span class="monthly-readout__meta">
+                  <strong data-monthly-name>2026 年 6 月</strong>
+                  <span data-monthly-detail>活跃 9 天 · 贡献占比 28.7%</span>
+                </span>
+              </div>
+
+              <div
+                class="monthly-chart"
+                data-monthly-chart
+                role="group"
+                aria-label="各月贡献柱状图，悬停或点选月份查看详情"
+              ></div>
+              <p class="chart-note">柱高按当前视图的最活跃月份归一化 · 数值为当月贡献总和</p>
+            </article>
+
+            <article class="rhythm-card rhythm-card--weekdays" aria-labelledby="weekdays-title">
+              <header class="card-head">
+                <div class="card-head__title">
+                  <span class="card-kicker">BY WEEKDAY</span>
+                  <h3 id="weekdays-title">一周节奏</h3>
+                </div>
+                <span class="weekday-highlight" data-weekday-highlight>周二 · 71 次</span>
+              </header>
+
+              <p class="weekday-statement" data-weekday-statement>周二，最常敲代码。</p>
+
+              <div
+                class="weekday-chart"
+                data-weekday-chart
+                role="img"
+                aria-label="周一 63 次，周二 71 次，周三 35 次，周四 40 次，周五 66 次，周六 24 次，周日 30 次"
+              ></div>
+
+              <div class="field-note">
+                <span class="field-note__label">OBSERVATION / 观测手记</span>
+                <p data-weekday-note>
+                  过去一年，周二接住了最多的提交（71 次），周六最安静（24 次）；周末贡献占 16.4%。
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="rhythm-foot">
+            <span>数据口径：GitHub 公开贡献日历 · 按自然日汇总</span>
+            <span>SNAPSHOT <i data-snapshot-date>2026.12.29</i></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           03 / ARCHIVE
+           =================================================================== -->
+      <section class="archive section" id="archive" aria-labelledby="archive-title">
+        <div class="container">
+          <header class="section-head">
+            <div class="section-head__main">
+              <div class="kicker">
+                <span class="kicker__no">03</span>
+                <span class="kicker__line" aria-hidden="true"></span>
+                <span class="kicker__text">YEARLY ARCHIVE</span>
+                <span class="kicker__cn">年度档案</span>
+              </div>
+              <h2 class="section-title" id="archive-title">把三年，<br />排成一条时间线。</h2>
+            </div>
+            <div class="section-aside archive-aside">
+              <p>从 2024 年的长跑，到 2026 年的脉冲。每一年都有自己的写法——点击任意年份，把它放回地貌里重新观察。</p>
+            </div>
+          </header>
+
+          <div class="archive-grid" data-archive-grid></div>
+
+          <div class="archive-foot">
+            <p><span class="archive-foot__mark" aria-hidden="true">✦</span> 2023.12.15，第一笔贡献；2024—2026，又写下 783 次。</p>
+            <span>2024 — 2026 · 3 个自然年</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================================================================
+           04 / REPOSITORIES
+           =================================================================== -->
+      <section class="about section" id="repos" aria-labelledby="repos-title">
+        <div class="container about-grid">
+          <div class="about-intro">
+            <div class="kicker">
+              <span class="kicker__no">04</span>
+              <span class="kicker__line" aria-hidden="true"></span>
+              <span class="kicker__text">BEHIND THE TERRAIN</span>
+              <span class="kicker__cn">仓库坐标</span>
+            </div>
+            <h2 class="section-title" id="repos-title">这片地貌，<br />属于禾明。</h2>
+
+            <div class="profile">
+              <img
+                class="avatar"
+                data-avatar
+                src="./src/assets/avatar.jpg"
+                alt="禾明（omnifj）的 GitHub 头像"
+                width="72"
+                height="72"
+                decoding="async"
+              />
+              <div class="profile__text">
+                <strong>禾明 <span>/ omnifj</span></strong>
+                <span class="profile__meta">GitHub ID @omnifj · 加入于 <i data-profile-joined>2023.12.15</i></span>
+              </div>
+            </div>
+
+            <p class="about-lead">
+              写 TypeScript 与 JavaScript，也碰 Go、Dart 和 CSS；折腾 Agent、Shader，也画一点像素。想到什么，就把什么做成仓库。
+            </p>
+
+            <div class="about-languages">
+              <span class="meta-label">常用语言 / LANGUAGES</span>
+              <div class="language-chips" data-language-chips></div>
+            </div>
+
+            <dl class="profile-stats" aria-label="GitHub 公开档案">
+              <div>
+                <dt>公开仓库</dt>
+                <dd data-profile-repos>23</dd>
+              </div>
+              <div>
+                <dt>关注者</dt>
+                <dd data-profile-followers>4</dd>
+              </div>
+              <div>
+                <dt>关注中</dt>
+                <dd data-profile-following>27</dd>
+              </div>
+            </dl>
+
+            <a
+              class="btn btn--primary"
+              href="https://github.com/omnifj"
+              target="_blank"
+              rel="noopener noreferrer"
+              data-github-link
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z" />
+              </svg>
+              <span>访问 GitHub 主页</span>
+              <svg class="icon-arrow" viewBox="0 0 16 16" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4.5 11.5 11.5 4.5M5.5 4.5h6v6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="repo-panel">
+            <div class="repo-panel__head">
+              <span class="meta-label">RECENTLY SHIPPED / 最近活跃</span>
+              <span class="repo-count" data-repo-count>06 / 23</span>
+            </div>
+            <ol class="repo-list" data-repo-list></ol>
+            <a
+              class="repo-all"
+              href="https://github.com/omnifj?tab=repositories"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>查看全部 <b data-hero-repos>23</b> 个公开仓库</span>
+              <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2.5 8h11M9 3.5 13.5 8 9 12.5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="footer-logo" href="#top" aria-label="回到顶部">
+              <svg viewBox="0 0 40 40" width="32" height="32" aria-hidden="true">
+                <path d="M20 5 34 12.5 20 20 6 12.5Z" fill="#ff9a54" />
+                <path d="M6 12.5 20 20v5L6 17.5Z" fill="#dce876" />
+                <path d="M34 12.5 20 20v5l14-7.5Z" fill="#84c97a" />
+                <path d="M6 18.3 20 25.8v5L6 23.3Z" fill="#84c97a" />
+                <path d="M34 18.3 20 25.8v5l14-7.5Z" fill="#4d9573" />
+                <path d="M6 24.1 20 31.6v5L6 29.1Z" fill="#4d9573" />
+                <path d="M34 24.1 20 31.6v5l14-7.5Z" fill="#244435" />
+              </svg>
+              <span>omnifj <i>/</i> 代码地貌</span>
+            </a>
+            <p>把每一天，垒成一片地貌。</p>
+            <span class="footer-stamp">FIELD NOTE 001 · 2026</span>
+          </div>
+
+          <div class="footer-cols">
+            <div class="footer-col">
+              <span class="footer-col__title">探索</span>
+              <a href="#top">地貌</a>
+              <a href="#readout">年度读数</a>
+              <a href="#rhythm">月度节奏</a>
+              <a href="#archive">年度档案</a>
+              <a href="#repos">仓库坐标</a>
+            </div>
+            <div class="footer-col">
+              <span class="footer-col__title">连接</span>
+              <a href="https://github.com/omnifj" target="_blank" rel="noopener noreferrer">GitHub @omnifj ↗</a>
+              <a href="https://github.com/omnifj?tab=repositories" target="_blank" rel="noopener noreferrer">全部公开仓库 ↗</a>
+              <a href="https://github.com/omnifj/omnifj.github.io" target="_blank" rel="noopener noreferrer">omnifj 的博客 ↗</a>
+            </div>
+            <div class="footer-col">
+              <span class="footer-col__title">数据</span>
+              <span>快照 <i data-snapshot-date>2026.12.29</i></span>
+              <span>来源 GitHub 贡献日历</span>
+              <span>纯静态 · 无追踪</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 omnifj · 用时间和代码垒成</span>
+          <span class="footer-credit">
+            等距像素渲染基于
+            <a href="https://github.com/jasonlong/isometric-contributions" target="_blank" rel="noopener noreferrer">jasonlong/isometric-contributions</a>
+            （MIT）重新实现
+          </span>
+          <a class="footer-top-link" href="#top">
+            <span>回到顶部</span>
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 13.5v-11M3.5 7 8 2.5 12.5 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
